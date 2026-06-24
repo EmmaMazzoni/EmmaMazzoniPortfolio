@@ -1,0 +1,59 @@
+nav {
+  position: relative;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+nav ul li {
+  position: relative;
+}
+
+nav ul li a {
+  display: block;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  color: #65a7a7;
+  font-size: 30px;
+  font-family: "Race Space", sans-serif;
+}
+
+nav ul li a:hover {
+  color: #c0f2bb;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #2d3a50;
+  border: 2px solid #c0f2bb;
+  border-radius: 10px;
+  padding: 10px;
+  z-index: 10;
+  min-width: 180px;
+  flex-direction: column;
+  gap: 0;
+}
+
+.dropdown-content li a {
+  font-size: 20px;
+  font-family: "Coda", sans-serif;
+  white-space: nowrap;
+}
+
+nav ul li:hover .dropdown-content {
+  display: flex;
+}
+
+.logo-link img {
+  display: block;
+}

@@ -1,0 +1,77 @@
+@font-face {
+  font-family: "Race Space";
+  src: url("/fonts/RACESPACEREGULAR.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Coda";
+  src: url("/fonts/Coda-Regular.ttf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #2d3a50;
+  background-image: url("/Background.png");
+  background-repeat: repeat;
+  color: #fcffed;
+  font-family: "Race Space", sans-serif;
+}
+
+p {
+  font-family: "Coda", sans-serif;
+  font-size: 30px;
+  color: #fcffed;
+  margin: 0;
+}
+
+h1 {
+  font-family: "Race Space", sans-serif;
+  color: #c0f2bb;
+  font-size: 68px;
+  margin: 0;
+}
+
+h2 {
+  color: #65a7a7;
+  font-size: 51px;
+  margin-bottom: 20px;
+}
+
+/* Traffic light dots */
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.dot-red {
+  background-color: #ce8282;
+}
+
+.dot-yellow {
+  background-color: #f8d794;
+}
+
+.dot-green {
+  background-color: #99b397;
+}
+
+/* Window title bar */
+.window-title-bar {
+  background-color: #fcffed;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  padding-left: 12px;
+  gap: 8px;
+}
